@@ -375,6 +375,9 @@ https://jmp2.uk/plu-642d4493aa2d690008f0a03f.m3u8
 #EXTINF:-1 channel-id="plutotv-685a99a8c28550566138e089" tvg-id="plutotv-685a99a8c28550566138e089" tvg-name="BBC Earth (France)" tvg-logo="https://images.pluto.tv/channels/685a99a8c28550566138e089/colorLogoPNG_1751984846129.png" group-title="Entertainment" tvg-chno="20",BBC Earth (France)
 https://jmp2.uk/plu-685a99a8c28550566138e089.m3u8
 
+#EXTINF:-1 channel-id="plutotv-69f8b5e9c2b638404fe8f818" tvg-id="plutotv-69f8b5e9c2b638404fe8f818" tvg-name="El último tema (Spain)" tvg-logo="https://images.pluto.tv/channels/69f8b5e9c2b638404fe8f818/colorLogoPNG_1797002677613.png" group-title="Entertainment" tvg-chno="20",El último tema (Spain)
+https://jmp2.uk/plu-69f8b5e9c2b638404fe8f818.m3u8
+
 #EXTINF:-1 channel-id="plutotv-64b585f84ea480000838e446" tvg-id="plutotv-64b585f84ea480000838e446" tvg-name="Pluto TV Icons (USA)" tvg-logo="https://images.pluto.tv/channels/64b585f84ea480000838e446/colorLogoPNG_1785343035531.png" group-title="Movies" tvg-chno="20",Pluto TV Icons (USA)
 https://jmp2.uk/plu-64b585f84ea480000838e446.m3u8
 
@@ -1944,8 +1947,8 @@ https://jmp2.uk/plu-61c098df897b9d00070375c8.m3u8
 #EXTINF:-1 channel-id="plutotv-62e7fa5ab5062e0007dcf97d" tvg-id="plutotv-62e7fa5ab5062e0007dcf97d" tvg-name="BBC Series (Italy)" tvg-logo="https://images.pluto.tv/channels/62e7fa5ab5062e0007dcf97d/colorLogoPNG_1770365241843.png" group-title="Series" tvg-chno="155",BBC Series (Italy)
 https://jmp2.uk/plu-62e7fa5ab5062e0007dcf97d.m3u8
 
-#EXTINF:-1 channel-id="plutotv-5caf330ea5068259a32320fd" tvg-id="plutotv-5caf330ea5068259a32320fd" tvg-name="MTV Ink Master (Germany)" tvg-logo="https://images.pluto.tv/channels/5caf330ea5068259a32320fd/colorLogoPNG_1783598886471.png" group-title="Series" tvg-chno="155",MTV Ink Master (Germany)
-https://jmp2.uk/plu-5caf330ea5068259a32320fd.m3u8
+#EXTINF:-1 channel-id="plutotv-66179238aec9680008126263" tvg-id="plutotv-66179238aec9680008126263" tvg-name="MTV Germany (Germany)" tvg-logo="https://images.pluto.tv/channels/66179238aec9680008126263/colorLogoPNG_1798043326650.png" group-title="Series" tvg-chno="155",MTV Germany (Germany)
+https://jmp2.uk/plu-66179238aec9680008126263.m3u8
 
 #EXTINF:-1 channel-id="plutotv-64f9cccf110545000837912e" tvg-id="plutotv-64f9cccf110545000837912e" tvg-name="MTV Ridiculousness (Canada)" tvg-logo="https://images.pluto.tv/channels/64f9cccf110545000837912e/colorLogoPNG-1734529908215.png" group-title="Comedy" tvg-chno="155",MTV Ridiculousness (Canada)
 https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8
@@ -1959,11 +1962,14 @@ https://jmp2.uk/plu-6aa043fe0c9f5239c2c508c2.m3u8
 #EXTINF:-1 channel-id="plutotv-65d879bd0d4561000805d190" tvg-id="plutotv-65d879bd0d4561000805d190" tvg-name="South Park: Kenny Collection (Denmark)" tvg-logo="https://images.pluto.tv/channels/65d879bd0d4561000805d190/colorLogoPNG.png" group-title="Entertainment" tvg-chno="155",South Park: Kenny Collection (Denmark)
 https://jmp2.uk/plu-65d879bd0d4561000805d190.m3u8
 
-#EXTINF:-1 channel-id="plutotv-5f9847fd513250000728a9a5" tvg-id="plutotv-5f9847fd513250000728a9a5" tvg-name="MTV Ridiculousness (Germany)" tvg-logo="https://images.pluto.tv/channels/5f9847fd513250000728a9a5/colorLogoPNG.png" group-title="Series" tvg-chno="156",MTV Ridiculousness (Germany)
-https://jmp2.uk/plu-5f9847fd513250000728a9a5.m3u8
+#EXTINF:-1 channel-id="plutotv-5caf330ea5068259a32320fd" tvg-id="plutotv-5caf330ea5068259a32320fd" tvg-name="MTV Ink Master (Germany)" tvg-logo="https://images.pluto.tv/channels/5caf330ea5068259a32320fd/colorLogoPNG_1783598886471.png" group-title="Series" tvg-chno="156",MTV Ink Master (Germany)
+https://jmp2.uk/plu-5caf330ea5068259a32320fd.m3u8
 
 #EXTINF:-1 channel-id="plutotv-65d87a058145cb0008265c2e" tvg-id="plutotv-65d87a058145cb0008265c2e" tvg-name="South Park: Cartman Collection (Denmark)" tvg-logo="https://images.pluto.tv/channels/65d87a058145cb0008265c2e/colorLogoPNG.png" group-title="Entertainment" tvg-chno="156",South Park: Cartman Collection (Denmark)
 https://jmp2.uk/plu-65d87a058145cb0008265c2e.m3u8
+
+#EXTINF:-1 channel-id="plutotv-5f9847fd513250000728a9a5" tvg-id="plutotv-5f9847fd513250000728a9a5" tvg-name="MTV Ridiculousness (Germany)" tvg-logo="https://images.pluto.tv/channels/5f9847fd513250000728a9a5/colorLogoPNG.png" group-title="Series" tvg-chno="157",MTV Ridiculousness (Germany)
+https://jmp2.uk/plu-5f9847fd513250000728a9a5.m3u8
 
 #EXTINF:-1 channel-id="plutotv-67a23b899a300a00086f3371" tvg-id="plutotv-67a23b899a300a00086f3371" tvg-name="Dominance FC TV (Norway)" tvg-logo="https://images.pluto.tv/channels/67a23b899a300a00086f3371/colorLogoPNG_1750773360727.png" group-title="Sport" tvg-chno="158",Dominance FC TV (Norway)
 https://jmp2.uk/plu-67a23b899a300a00086f3371.m3u8
@@ -7245,14 +7251,14 @@ https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8
 #EXTINF:-1 channel-id="plutotv-61c0bbd95df1da0007bed5a0" tvg-id="plutotv-61c0bbd95df1da0007bed5a0" tvg-name="Totally Turtles (Denmark)" tvg-logo="https://images.pluto.tv/channels/61c0bbd95df1da0007bed5a0/colorLogoPNG.png" group-title="Entertainment" tvg-chno="999",Totally Turtles (Denmark)
 https://jmp2.uk/plu-61c0bbd95df1da0007bed5a0.m3u8
 
+#EXTINF:-1 channel-id="samsungtvplus-CA4100007AK" tvg-id="samsungtvplus-CA4100007AK" tvg-name="AFV with Alfonso Ribeiro (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4100007AK_20261223T175620SQUARE.png" group-title="Comedy" tvg-chno="1000",AFV with Alfonso Ribeiro (Canada)
+https://jmp2.uk/stvp-CA4100007AK
+
 #EXTINF:-1 channel-id="plutotv-61b3b8c645b45d0007a9bb8d" tvg-id="plutotv-61b3b8c645b45d0007a9bb8d" tvg-name="Blue Bloods (USA)" tvg-logo="https://images.pluto.tv/channels/61b3b8c645b45d0007a9bb8d/colorLogoPNG_1731834396573.png" group-title="Series" tvg-chno="1000",Blue Bloods (USA)
 https://jmp2.uk/plu-61b3b8c645b45d0007a9bb8d.m3u8
 
 #EXTINF:-1 channel-id="plutotv-62cbef9ebb857100072fc187" tvg-id="plutotv-62cbef9ebb857100072fc187" tvg-name="Global News National (Canada)" tvg-logo="https://images.pluto.tv/channels/62cbef9ebb857100072fc187/colorLogoPNG.png" group-title="News" tvg-chno="1000",Global News National (Canada)
 https://jmp2.uk/plu-62cbef9ebb857100072fc187.m3u8
-
-#EXTINF:-1 channel-id="samsungtvplus-CA1400017PU" tvg-id="samsungtvplus-CA1400017PU" tvg-name="Property Brothers (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400017PU_20261221T201435SQUARE.png" group-title="Lifestyle" tvg-chno="1000",Property Brothers (Canada)
-https://jmp2.uk/stvp-CA1400017PU
 
 #EXTINF:-1 channel-id="plutotv-68adb066f7d7f0a9b9ff5d32" tvg-id="plutotv-68adb066f7d7f0a9b9ff5d32" tvg-name="Smølferne (Denmark)" tvg-logo="https://images.pluto.tv/channels/68adb066f7d7f0a9b9ff5d32/colorLogoPNG_1760363216935.png" group-title="Entertainment" tvg-chno="1000",Smølferne (Denmark)
 https://jmp2.uk/plu-68adb066f7d7f0a9b9ff5d32.m3u8
@@ -7263,8 +7269,11 @@ https://jmp2.uk/stvp-IN38000072R
 #EXTINF:-1 channel-id="samsungtvplus-IN4000600Q" tvg-id="samsungtvplus-IN4000600Q" tvg-name="Bollygold (India)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20261215T044542SQUARE.png" group-title="Movies" tvg-chno="1001",Bollygold (India)
 https://jmp2.uk/stvp-IN4000600Q
 
-#EXTINF:-1 channel-id="samsungtvplus-CAAJ2700027GW" tvg-id="samsungtvplus-CAAJ2700027GW" tvg-name="Game Show Central (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ2700027GW_20261221T201336SQUARE.png" group-title="Series" tvg-chno="1001",Game Show Central (Canada)
-https://jmp2.uk/stvp-CAAJ2700027GW
+#EXTINF:-1 channel-id="samsungtvplus-CA34000033Z" tvg-id="samsungtvplus-CA34000033Z" tvg-name="Hearties (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA34000033Z_20261223T175641SQUARE.png" group-title="Entertainment" tvg-chno="1001",Hearties (Canada)
+https://jmp2.uk/stvp-CA34000033Z
+
+#EXTINF:-1 channel-id="samsungtvplus-US2600007WJ" tvg-id="samsungtvplus-US2600007WJ" tvg-name="NFL Channel (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600007WJ_20261223T175304SQUARE.png" group-title="Sport" tvg-chno="1001",NFL Channel (United States)
+https://jmp2.uk/stvp-US2600007WJ
 
 #EXTINF:-1 channel-id="plutotv-67f3fb1cdea1c5e0d588ac1b" tvg-id="plutotv-67f3fb1cdea1c5e0d588ac1b" tvg-name="Pluto TV Ungdomsserier (Denmark)" tvg-logo="https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png" group-title="Entertainment" tvg-chno="1001",Pluto TV Ungdomsserier (Denmark)
 https://jmp2.uk/plu-67f3fb1cdea1c5e0d588ac1b.m3u8
@@ -7275,20 +7284,23 @@ https://jmp2.uk/rok-58e6bfd1c4819af32ead547dbc82e1f8.m3u8
 #EXTINF:-1 channel-id="samsungtvplus-IN46000184H" tvg-id="samsungtvplus-IN46000184H" tvg-name="Kings Of Comedy (India)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN46000184H_20261215T044547SQUARE.png" group-title="Entertainment" tvg-chno="1002",Kings Of Comedy (India)
 https://jmp2.uk/stvp-IN46000184H
 
-#EXTINF:-1 channel-id="samsungtvplus-CAAJ270002855" tvg-id="samsungtvplus-CAAJ270002855" tvg-name="The Pet Collective (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ270002855_20261221T201401SQUARE.png" group-title="Documentaries" tvg-chno="1002",The Pet Collective (Canada)
-https://jmp2.uk/stvp-CAAJ270002855
+#EXTINF:-1 channel-id="samsungtvplus-USAJ26000054W" tvg-id="samsungtvplus-USAJ26000054W" tvg-name="Paramount Movie Channel (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ26000054W_20261223T175200SQUARE.png" group-title="Movies" tvg-chno="1002",Paramount Movie Channel (United States)
+https://jmp2.uk/stvp-USAJ26000054W
 
 #EXTINF:-1 channel-id="plutotv-6ad7a8411beb399aadd298d3" tvg-id="plutotv-6ad7a8411beb399aadd298d3" tvg-name="Third Watch (USA)" tvg-logo="https://images.pluto.tv/channels/6ad7a8411beb399aadd298d3/colorLogoPNG_1793382689276.png" group-title="Series" tvg-chno="1002",Third Watch (USA)
 https://jmp2.uk/plu-6ad7a8411beb399aadd298d3.m3u8
 
+#EXTINF:-1 channel-id="samsungtvplus-CABB25000248J" tvg-id="samsungtvplus-CABB25000248J" tvg-name="This Old House (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB25000248J_20261223T175700SQUARE.png" group-title="Lifestyle" tvg-chno="1002",This Old House (Canada)
+https://jmp2.uk/stvp-CABB25000248J
+
 #EXTINF:-1 channel-id="samsungtvplus-IN3800001ZH" tvg-id="samsungtvplus-IN3800001ZH" tvg-name="Aaj Tak HD (India)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800001ZH_20261215T044536SQUARE.png" group-title="News" tvg-chno="1003",Aaj Tak HD (India)
 https://jmp2.uk/stvp-IN3800001ZH
 
-#EXTINF:-1 channel-id="samsungtvplus-CAAJ27000079E" tvg-id="samsungtvplus-CAAJ27000079E" tvg-name="FilmRise True Crime (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ27000079E_20261221T201329SQUARE.png" group-title="Entertainment" tvg-chno="1003",FilmRise True Crime (Canada)
-https://jmp2.uk/stvp-CAAJ27000079E
+#EXTINF:-1 channel-id="samsungtvplus-CA1400007U9" tvg-id="samsungtvplus-CA1400007U9" tvg-name="Corner Gas Channel by CTV (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400007U9_20261223T175633SQUARE.png" group-title="Comedy" tvg-chno="1003",Corner Gas Channel by CTV (Canada)
+https://jmp2.uk/stvp-CA1400007U9
 
-#EXTINF:-1 channel-id="samsungtvplus-USBD2700014QW" tvg-id="samsungtvplus-USBD2700014QW" tvg-name="Forged In Fire (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD2700014QW_20261221T201114SQUARE.png" group-title="Series" tvg-chno="1003",Forged In Fire (United States)
-https://jmp2.uk/stvp-USBD2700014QW
+#EXTINF:-1 channel-id="samsungtvplus-USBB5200019FO" tvg-id="samsungtvplus-USBB5200019FO" tvg-name="Lifetime Holiday Movie Favorites (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200019FO_20261223T175253SQUARE.png" group-title="Movies" tvg-chno="1003",Lifetime Holiday Movie Favorites (United States)
+https://jmp2.uk/stvp-USBB5200019FO
 
 #EXTINF:-1 channel-id="plutotv-61c09a78bd194c0008decc28" tvg-id="plutotv-61c09a78bd194c0008decc28" tvg-name="Pluto TV Juniorklubben (Denmark)" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" group-title="Kids" tvg-chno="1003",Pluto TV Juniorklubben (Denmark)
 https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8
@@ -7299,20 +7311,17 @@ https://jmp2.uk/plu-69440d0611f6c6384ab78306.m3u8
 #EXTINF:-1 channel-id="samsungtvplus-IN4600012BD" tvg-id="samsungtvplus-IN4600012BD" tvg-name="ABP News (India)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4600012BD_20261102T074416SQUARE.png" group-title="News" tvg-chno="1004",ABP News (India)
 https://jmp2.uk/stvp-IN4600012BD
 
-#EXTINF:-1 channel-id="samsungtvplus-CA3600002E6" tvg-id="samsungtvplus-CA3600002E6" tvg-name="Christmas Vibes (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3600002E6_20261221T201423SQUARE.png" group-title="Entertainment" tvg-chno="1004",Christmas Vibes (Canada)
-https://jmp2.uk/stvp-CA3600002E6
+#EXTINF:-1 channel-id="samsungtvplus-CA3600003WG" tvg-id="samsungtvplus-CA3600003WG" tvg-name="Holiday Fireplace Vibes (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3600003WG_20261223T175649SQUARE.png" group-title="Entertainment" tvg-chno="1004",Holiday Fireplace Vibes (Canada)
+https://jmp2.uk/stvp-CA3600003WG
+
+#EXTINF:-1 channel-id="samsungtvplus-US3600005FR" tvg-id="samsungtvplus-US3600005FR" tvg-name="Holiday Fireplace Vibes (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600005FR_20261223T175239SQUARE.png" group-title="Entertainment" tvg-chno="1004",Holiday Fireplace Vibes (United States)
+https://jmp2.uk/stvp-US3600005FR
 
 #EXTINF:-1 channel-id="plutotv-61c09938e0d3a700072b68b1" tvg-id="plutotv-61c09938e0d3a700072b68b1" tvg-name="Pluto TV Tegnefilm (Denmark)" tvg-logo="https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/colorLogoPNG_1749627293329.png" group-title="Entertainment" tvg-chno="1004",Pluto TV Tegnefilm (Denmark)
 https://jmp2.uk/plu-61c09938e0d3a700072b68b1.m3u8
 
-#EXTINF:-1 channel-id="samsungtvplus-US390001557" tvg-id="samsungtvplus-US390001557" tvg-name="The Amazing Race (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US390001557_20261221T201155SQUARE.png" group-title="Series" tvg-chno="1004",The Amazing Race (United States)
-https://jmp2.uk/stvp-US390001557
-
 #EXTINF:-1 channel-id="plutotv-6536725167bd1a00084481bc" tvg-id="plutotv-6536725167bd1a00084481bc" tvg-name="CBC News (Canada)" tvg-logo="https://images.pluto.tv/channels/6536725167bd1a00084481bc/colorLogoPNG_1731835269288.png" group-title="News" tvg-chno="1005",CBC News (Canada)
 https://jmp2.uk/plu-6536725167bd1a00084481bc.m3u8
-
-#EXTINF:-1 channel-id="samsungtvplus-US3600006IN" tvg-id="samsungtvplus-US3600006IN" tvg-name="Christmas Vibes (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600006IN_20261221T201110SQUARE.png" group-title="Entertainment" tvg-chno="1005",Christmas Vibes (United States)
-https://jmp2.uk/stvp-US3600006IN
 
 #EXTINF:-1 channel-id="plutotv-6675c742ca74680008566b88" tvg-id="plutotv-6675c742ca74680008566b88" tvg-name="Nash Bridges (USA)" tvg-logo="https://images.pluto.tv/channels/6675c742ca74680008566b88/colorLogoPNG.png" group-title="Series" tvg-chno="1005",Nash Bridges (USA)
 https://jmp2.uk/plu-6675c742ca74680008566b88.m3u8
@@ -8025,9 +8034,6 @@ https://jmp2.uk/stvp-IN2600020H9
 #EXTINF:-1 channel-id="samsungtvplus-IN400000830" tvg-id="samsungtvplus-IN400000830" tvg-name="ENT Live (India)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400000830_20260623T014807SQUARE.png" group-title="Entertainment" tvg-chno="1224",ENT Live (India)
 https://jmp2.uk/stvp-IN400000830
 
-#EXTINF:-1 channel-id="samsungtvplus-USBB5200019FO" tvg-id="samsungtvplus-USBB5200019FO" tvg-name="Lifetime Holiday Movie Favorites (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200019FO_20261216T225822SQUARE.png" group-title="Movies" tvg-chno="1225",Lifetime Holiday Movie Favorites (United States)
-https://jmp2.uk/stvp-USBB5200019FO
-
 #EXTINF:-1 channel-id="plutotv-6532e6a9bdf3cf000887ab29" tvg-id="plutotv-6532e6a9bdf3cf000887ab29" tvg-name="More True Crime (USA)" tvg-logo="https://images.pluto.tv/channels/6532e6a9bdf3cf000887ab29/colorLogoPNG.png" group-title="Entertainment" tvg-chno="1225",More True Crime (USA)
 https://jmp2.uk/plu-6532e6a9bdf3cf000887ab29.m3u8
 
@@ -8084,9 +8090,6 @@ https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8
 
 #EXTINF:-1 channel-id="plutotv-6ad7a23d0f04c58afc0110ad" tvg-id="plutotv-6ad7a23d0f04c58afc0110ad" tvg-name="I (Almost) Got Away With It (USA)" tvg-logo="https://images.pluto.tv/channels/6ad7a23d0f04c58afc0110ad/colorLogoPNG_1793382563465.png" group-title="Entertainment" tvg-chno="1250",I (Almost) Got Away With It (USA)
 https://jmp2.uk/plu-6ad7a23d0f04c58afc0110ad.m3u8
-
-#EXTINF:-1 channel-id="samsungtvplus-USAJ26000054W" tvg-id="samsungtvplus-USAJ26000054W" tvg-name="Paramount Movie Channel (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ26000054W_20261125T213550SQUARE.png" group-title="Movies" tvg-chno="1250",Paramount Movie Channel (United States)
-https://jmp2.uk/stvp-USAJ26000054W
 
 #EXTINF:-1 channel-id="plutotv-5f12136385bccc00070142ed" tvg-id="plutotv-5f12136385bccc00070142ed" tvg-name="Pluto TV Anime (Brazil)" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1785430875394.png" group-title="Entertainment" tvg-chno="1251",Pluto TV Anime (Brazil)
 https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
@@ -8658,9 +8661,6 @@ https://jmp2.uk/stvp-INBA5100021WP
 #EXTINF:-1 channel-id="samsungtvplus-INBA5100022O4" tvg-id="samsungtvplus-INBA5100022O4" tvg-name="Bloomberg Originals (India)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA5100022O4_20260623T011857SQUARE.png" group-title="News" tvg-chno="1476",Bloomberg Originals (India)
 https://jmp2.uk/stvp-INBA5100022O4
 
-#EXTINF:-1 channel-id="samsungtvplus-CA34000033Z" tvg-id="samsungtvplus-CA34000033Z" tvg-name="Hearties (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA34000033Z_20261210T171344SQUARE.png" group-title="Entertainment" tvg-chno="1480",Hearties (Canada)
-https://jmp2.uk/stvp-CA34000033Z
-
 #EXTINF:-1 channel-id="plutotv-5dd6dae8ce788b0009eaf77b" tvg-id="plutotv-5dd6dae8ce788b0009eaf77b" tvg-name="Pluto TV Kids (Mexico)" tvg-logo="https://images.pluto.tv/channels/5dd6dae8ce788b0009eaf77b/colorLogoPNG.png" group-title="Kids" tvg-chno="1480",Pluto TV Kids (Mexico)
 https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8
 
@@ -9180,6 +9180,9 @@ https://jmp2.uk/stvp-CABC23000189A
 #EXTINF:-1 channel-id="plutotv-6532e8342cf13100083b404c" tvg-id="plutotv-6532e8342cf13100083b404c" tvg-name="Warner Bros. TV Say Yes to the Dress (USA)" tvg-logo="https://images.pluto.tv/channels/6532e8342cf13100083b404c/colorLogoPNG.png" group-title="Series" tvg-chno="1805",Warner Bros. TV Say Yes to the Dress (USA)
 https://jmp2.uk/plu-6532e8342cf13100083b404c.m3u8
 
+#EXTINF:-1 channel-id="samsungtvplus-CAAJ27000079E" tvg-id="samsungtvplus-CAAJ27000079E" tvg-name="FilmRise True Crime (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ27000079E_20261223T175525SQUARE.png" group-title="Entertainment" tvg-chno="1807",FilmRise True Crime (Canada)
+https://jmp2.uk/stvp-CAAJ27000079E
+
 #EXTINF:-1 channel-id="samsungtvplus-IN4600009F9" tvg-id="samsungtvplus-IN4600009F9" tvg-name="Hooray Kids (India)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4600009F9_20260623T015044SQUARE.png" group-title="Kids" tvg-chno="1808",Hooray Kids (India)
 https://jmp2.uk/stvp-IN4600009F9
 
@@ -9582,6 +9585,9 @@ https://jmp2.uk/stvp-USBC21000142T
 #EXTINF:-1 channel-id="samsungtvplus-IN46000011Q" tvg-id="samsungtvplus-IN46000011Q" tvg-name="XXTreme Jobs (India)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN46000011Q_20260623T013253SQUARE.png" group-title="Entertainment" tvg-chno="2006",XXTreme Jobs (India)
 https://jmp2.uk/stvp-IN46000011Q
 
+#EXTINF:-1 channel-id="samsungtvplus-CA1400017PU" tvg-id="samsungtvplus-CA1400017PU" tvg-name="Property Brothers (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400017PU_20261223T175655SQUARE.png" group-title="Lifestyle" tvg-chno="2007",Property Brothers (Canada)
+https://jmp2.uk/stvp-CA1400017PU
+
 #EXTINF:-1 channel-id="samsungtvplus-US3300018IC" tvg-id="samsungtvplus-US3300018IC" tvg-name="Property Brothers (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3300018IC_20261023T223614SQUARE.png" group-title="Lifestyle" tvg-chno="2007",Property Brothers (United States)
 https://jmp2.uk/stvp-US3300018IC
 
@@ -9599,9 +9605,6 @@ https://jmp2.uk/stvp-CA9000103C
 
 #EXTINF:-1 channel-id="samsungtvplus-USAJ3400020KC" tvg-id="samsungtvplus-USAJ3400020KC" tvg-name="Tiny House Nation (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3400020KC_20261125T213616SQUARE.png" group-title="Lifestyle" tvg-chno="2012",Tiny House Nation (United States)
 https://jmp2.uk/stvp-USAJ3400020KC
-
-#EXTINF:-1 channel-id="samsungtvplus-CABB25000248J" tvg-id="samsungtvplus-CABB25000248J" tvg-name="This Old House (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB25000248J_20261116T194158SQUARE.png" group-title="Lifestyle" tvg-chno="2015",This Old House (Canada)
-https://jmp2.uk/stvp-CABB25000248J
 
 #EXTINF:-1 channel-id="samsungtvplus-USBC13000065U" tvg-id="samsungtvplus-USBC13000065U" tvg-name="This Old House (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC13000065U_20260127T205359SQUARE.png" group-title="Lifestyle" tvg-chno="2015",This Old House (United States)
 https://jmp2.uk/stvp-USBC13000065U
@@ -9960,9 +9963,6 @@ https://jmp2.uk/plu-672e4d915534bb0008c50168.m3u8
 #EXTINF:-1 channel-id="plutotv-643f03b9d8436e0008edf021" tvg-id="plutotv-643f03b9d8436e0008edf021" tvg-name="Family Feud Classic (USA)" tvg-logo="https://images.pluto.tv/channels/643f03b9d8436e0008edf021/colorLogoPNG.png" group-title="Series" tvg-chno="2300",Family Feud Classic (USA)
 https://jmp2.uk/plu-643f03b9d8436e0008edf021.m3u8
 
-#EXTINF:-1 channel-id="samsungtvplus-US2600007WJ" tvg-id="samsungtvplus-US2600007WJ" tvg-name="NFL Channel (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600007WJ_20261120T235948SQUARE.png" group-title="Sport" tvg-chno="2310",NFL Channel (United States)
-https://jmp2.uk/stvp-US2600007WJ
-
 #EXTINF:-1 channel-id="samsungtvplus-CA1400001PI" tvg-id="samsungtvplus-CA1400001PI" tvg-name="MLB Channel (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400001PI_20261013T224422SQUARE.png" group-title="Sport" tvg-chno="2315",MLB Channel (Canada)
 https://jmp2.uk/stvp-CA1400001PI
 
@@ -10161,7 +10161,7 @@ https://jmp2.uk/stvp-US400001M2
 #EXTINF:-1 channel-id="samsungtvplus-USBB400000145" tvg-id="samsungtvplus-USBB400000145" tvg-name="GolfPass (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB400000145_20260818T061041SQUARE.png" group-title="Sport" tvg-chno="2438",GolfPass (United States)
 https://jmp2.uk/stvp-USBB400000145
 
-#EXTINF:-1 channel-id="plutotv-5aec96ec5126c2157123c657" tvg-id="plutotv-5aec96ec5126c2157123c657" tvg-name="Nosey (USA)" tvg-logo="https://images.pluto.tv/channels/5aec96ec5126c2157123c657/colorLogoPNG.png" group-title="Series" tvg-chno="2440",Nosey (USA)
+#EXTINF:-1 channel-id="plutotv-5aec96ec5126c2157123c657" tvg-id="plutotv-5aec96ec5126c2157123c657" tvg-name="Nosey (USA)" tvg-logo="https://images.pluto.tv/channels/5aec96ec5126c2157123c657/colorLogoPNG_1797972771188.png" group-title="Series" tvg-chno="2440",Nosey (USA)
 https://jmp2.uk/plu-5aec96ec5126c2157123c657.m3u8
 
 #EXTINF:-1 channel-id="samsungtvplus-CA4100009B0" tvg-id="samsungtvplus-CA4100009B0" tvg-name="Rick Shiels Golf TV (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4100009B0_20261221T201439SQUARE.png" group-title="Sport" tvg-chno="2440",Rick Shiels Golf TV (Canada)
@@ -10188,7 +10188,7 @@ https://jmp2.uk/stvp-CABD1200013IH
 #EXTINF:-1 channel-id="samsungtvplus-USBD1700009P5" tvg-id="samsungtvplus-USBD1700009P5" tvg-name="World Poker Tour (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1700009P5_20250602T231543SQUARE.png" group-title="Sport" tvg-chno="2448",World Poker Tour (United States)
 https://jmp2.uk/stvp-USBD1700009P5
 
-#EXTINF:-1 channel-id="plutotv-634ee8f95aa9870007248333" tvg-id="plutotv-634ee8f95aa9870007248333" tvg-name="Confess by Nosey (USA)" tvg-logo="https://images.pluto.tv/channels/634ee8f95aa9870007248333/colorLogoPNG.png" group-title="Series" tvg-chno="2450",Confess by Nosey (USA)
+#EXTINF:-1 channel-id="plutotv-634ee8f95aa9870007248333" tvg-id="plutotv-634ee8f95aa9870007248333" tvg-name="Confess by Nosey (USA)" tvg-logo="https://images.pluto.tv/channels/634ee8f95aa9870007248333/colorLogoPNG_1797973220703.png" group-title="Series" tvg-chno="2450",Confess by Nosey (USA)
 https://jmp2.uk/plu-634ee8f95aa9870007248333.m3u8
 
 #EXTINF:-1 channel-id="samsungtvplus-CA1800005O1" tvg-id="samsungtvplus-CA1800005O1" tvg-name="Triton Poker (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1800005O1_20261109T015851SQUARE.png" group-title="Sport" tvg-chno="2450",Triton Poker (Canada)
@@ -10197,7 +10197,7 @@ https://jmp2.uk/stvp-CA1800005O1
 #EXTINF:-1 channel-id="samsungtvplus-US18000206C" tvg-id="samsungtvplus-US18000206C" tvg-name="Triton Poker (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US18000206C_20260804T045907SQUARE.png" group-title="Sport" tvg-chno="2450",Triton Poker (United States)
 https://jmp2.uk/stvp-US18000206C
 
-#EXTINF:-1 channel-id="plutotv-5e9decb953e157000752321c" tvg-id="plutotv-5e9decb953e157000752321c" tvg-name="Judge Nosey (USA)" tvg-logo="https://images.pluto.tv/channels/5e9decb953e157000752321c/colorLogoPNG.png" group-title="Series" tvg-chno="2460",Judge Nosey (USA)
+#EXTINF:-1 channel-id="plutotv-5e9decb953e157000752321c" tvg-id="plutotv-5e9decb953e157000752321c" tvg-name="Judge Nosey (USA)" tvg-logo="https://images.pluto.tv/channels/5e9decb953e157000752321c/colorLogoPNG_1797972676245.png" group-title="Series" tvg-chno="2460",Judge Nosey (USA)
 https://jmp2.uk/plu-5e9decb953e157000752321c.m3u8
 
 #EXTINF:-1 channel-id="plutotv-6283d51144ad8f0007fa382d" tvg-id="plutotv-6283d51144ad8f0007fa382d" tvg-name="The Judge Judy Channel (USA)" tvg-logo="https://images.pluto.tv/channels/6283d51144ad8f0007fa382d/colorLogoPNG.png" group-title="Series" tvg-chno="2470",The Judge Judy Channel (USA)
@@ -10395,9 +10395,6 @@ https://jmp2.uk/stvp-USBD120001614
 #EXTINF:-1 channel-id="plutotv-61e9af6bfbbcc6000700119b" tvg-id="plutotv-61e9af6bfbbcc6000700119b" tvg-name="WeatherNation Los Angeles (USA)" tvg-logo="https://images.pluto.tv/channels/61e9af6bfbbcc6000700119b/colorLogoPNG.png" group-title="News" tvg-chno="2620",WeatherNation Los Angeles (USA)
 https://jmp2.uk/plu-61e9af6bfbbcc6000700119b.m3u8
 
-#EXTINF:-1 channel-id="samsungtvplus-CA4100007AK" tvg-id="samsungtvplus-CA4100007AK" tvg-name="AFV with Alfonso Ribeiro (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4100007AK_20261125T194457SQUARE.png" group-title="Comedy" tvg-chno="2621",AFV with Alfonso Ribeiro (Canada)
-https://jmp2.uk/stvp-CA4100007AK
-
 #EXTINF:-1 channel-id="samsungtvplus-US4100038R9" tvg-id="samsungtvplus-US4100038R9" tvg-name="AFV with Alfonso Ribeiro (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100038R9_20261023T223546SQUARE.png" group-title="Comedy" tvg-chno="2621",AFV with Alfonso Ribeiro (United States)
 https://jmp2.uk/stvp-US4100038R9
 
@@ -10500,9 +10497,6 @@ https://jmp2.uk/rok-8abbea29b86a5a5da299c7ef2e288cab.m3u8
 #EXTINF:-1 channel-id="roku-645518dc5f92519688baed84d025b14e" tvg-id="roku-645518dc5f92519688baed84d025b14e" tvg-name="JAIL" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/645518dc5f92519688baed84d025b14e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1709832057729_JAIL_IMAGE_HUD_2_Meela_Hice.png" group-title="Entertainment" tvg-chno="2674",JAIL
 https://jmp2.uk/rok-645518dc5f92519688baed84d025b14e.m3u8
 
-#EXTINF:-1 channel-id="samsungtvplus-CA1400007U9" tvg-id="samsungtvplus-CA1400007U9" tvg-name="Corner Gas Channel by CTV (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400007U9_20260421T140304SQUARE.png" group-title="Comedy" tvg-chno="2675",Corner Gas Channel by CTV (Canada)
-https://jmp2.uk/stvp-CA1400007U9
-
 #EXTINF:-1 channel-id="samsungtvplus-USBB3500003D6" tvg-id="samsungtvplus-USBB3500003D6" tvg-name="Family Ties (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3500003D6_20260421T142903SQUARE.png" group-title="Comedy" tvg-chno="2675",Family Ties (United States)
 https://jmp2.uk/stvp-USBB3500003D6
 
@@ -10599,11 +10593,17 @@ https://jmp2.uk/stvp-USBB3500001O6
 #EXTINF:-1 channel-id="samsungtvplus-US3900014MX" tvg-id="samsungtvplus-US3900014MX" tvg-name="Survivor (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3900014MX_20260602T091535SQUARE.png" group-title="Series" tvg-chno="2724",Survivor (United States)
 https://jmp2.uk/stvp-US3900014MX
 
+#EXTINF:-1 channel-id="samsungtvplus-US390001557" tvg-id="samsungtvplus-US390001557" tvg-name="The Amazing Race (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US390001557_20261223T175322SQUARE.png" group-title="Series" tvg-chno="2725",The Amazing Race (United States)
+https://jmp2.uk/stvp-US390001557
+
 #EXTINF:-1 channel-id="samsungtvplus-US3500006VF" tvg-id="samsungtvplus-US3500006VF" tvg-name="America&#x27;s Got Talent (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3500006VF_20261214T215141SQUARE.png" group-title="Series" tvg-chno="2727",America's Got Talent (United States)
 https://jmp2.uk/stvp-US3500006VF
 
 #EXTINF:-1 channel-id="samsungtvplus-USBD3500041ZF" tvg-id="samsungtvplus-USBD3500041ZF" tvg-name="American Pickers by History (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500041ZF_20261016T224622SQUARE.png" group-title="Documentaries" tvg-chno="2729",American Pickers by History (United States)
 https://jmp2.uk/stvp-USBD3500041ZF
+
+#EXTINF:-1 channel-id="samsungtvplus-USBD2700014QW" tvg-id="samsungtvplus-USBD2700014QW" tvg-name="Forged In Fire (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD2700014QW_20261223T175229SQUARE.png" group-title="Series" tvg-chno="2734",Forged In Fire (United States)
+https://jmp2.uk/stvp-USBD2700014QW
 
 #EXTINF:-1 channel-id="samsungtvplus-USBB520002173" tvg-id="samsungtvplus-USBB520002173" tvg-name="Ice Road Truckers (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB520002173_20260825T040228SQUARE.png" group-title="Series" tvg-chno="2739",Ice Road Truckers (United States)
 https://jmp2.uk/stvp-USBB520002173
@@ -10664,6 +10664,9 @@ https://jmp2.uk/stvp-USBD700021WG
 
 #EXTINF:-1 channel-id="plutotv-6792c30abc03978b9b8bb832" tvg-id="plutotv-6792c30abc03978b9b8bb832" tvg-name="The NBA Channel (USA)" tvg-logo="https://images.pluto.tv/channels/6792c30abc03978b9b8bb832/colorLogoPNG_1793984084091.png" group-title="Sport" tvg-chno="2805",The NBA Channel (USA)
 https://jmp2.uk/plu-6792c30abc03978b9b8bb832.m3u8
+
+#EXTINF:-1 channel-id="samsungtvplus-CAAJ2700027GW" tvg-id="samsungtvplus-CAAJ2700027GW" tvg-name="Game Show Central (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ2700027GW_20261223T175534SQUARE.png" group-title="Series" tvg-chno="2810",Game Show Central (Canada)
+https://jmp2.uk/stvp-CAAJ2700027GW
 
 #EXTINF:-1 channel-id="samsungtvplus-USAJ3400012FA" tvg-id="samsungtvplus-USAJ3400012FA" tvg-name="Game Show Central (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3400012FA_20260701T005907SQUARE.png" group-title="Series" tvg-chno="2810",Game Show Central (United States)
 https://jmp2.uk/stvp-USAJ3400012FA
@@ -11156,6 +11159,9 @@ https://jmp2.uk/stvp-US300065DB
 
 #EXTINF:-1 channel-id="plutotv-66ff0cf663292d0008320cf8" tvg-id="plutotv-66ff0cf663292d0008320cf8" tvg-name="No Reservations (USA)" tvg-logo="https://images.pluto.tv/channels/66ff0cf663292d0008320cf8/colorLogoPNG.png" group-title="Lifestyle" tvg-chno="3510",No Reservations (USA)
 https://jmp2.uk/plu-66ff0cf663292d0008320cf8.m3u8
+
+#EXTINF:-1 channel-id="samsungtvplus-CAAJ270002855" tvg-id="samsungtvplus-CAAJ270002855" tvg-name="The Pet Collective (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ270002855_20261223T175603SQUARE.png" group-title="Documentaries" tvg-chno="3510",The Pet Collective (Canada)
+https://jmp2.uk/stvp-CAAJ270002855
 
 #EXTINF:-1 channel-id="samsungtvplus-USAJ3504704A" tvg-id="samsungtvplus-USAJ3504704A" tvg-name="The Pet Collective (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504704A_20240520T214709SQUARE.png" group-title="Documentaries" tvg-chno="3510",The Pet Collective (United States)
 https://jmp2.uk/stvp-USAJ3504704A
@@ -14514,14 +14520,14 @@ https://jmp2.uk/stvp-CABB260002016
 #EXTINF:-1 channel-id="samsungtvplus-USBA3800004EL" tvg-id="samsungtvplus-USBA3800004EL" tvg-name="Fireplace Vibes (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800004EL_20260421T143340SQUARE.png" group-title="Entertainment" tvg-chno="4587",Fireplace Vibes (United States)
 https://jmp2.uk/stvp-USBA3800004EL
 
-#EXTINF:-1 channel-id="samsungtvplus-CA3600003WG" tvg-id="samsungtvplus-CA3600003WG" tvg-name="Holiday Fireplace Vibes (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3600003WG_20261208T205437SQUARE.png" group-title="Entertainment" tvg-chno="4590",Holiday Fireplace Vibes (Canada)
-https://jmp2.uk/stvp-CA3600003WG
-
-#EXTINF:-1 channel-id="samsungtvplus-US3600005FR" tvg-id="samsungtvplus-US3600005FR" tvg-name="Holiday Fireplace Vibes (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600005FR_20261208T205202SQUARE.png" group-title="Entertainment" tvg-chno="4590",Holiday Fireplace Vibes (United States)
-https://jmp2.uk/stvp-US3600005FR
-
 #EXTINF:-1 channel-id="plutotv-64d161c93c785e0008df575e" tvg-id="plutotv-64d161c93c785e0008df575e" tvg-name="Vevo Íconos Latinos (USA)" tvg-logo="https://images.pluto.tv/channels/64d161c93c785e0008df575e/colorLogoPNG.png" group-title="Entertainment" tvg-chno="4590",Vevo Íconos Latinos (USA)
 https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8
+
+#EXTINF:-1 channel-id="samsungtvplus-CA3600002E6" tvg-id="samsungtvplus-CA3600002E6" tvg-name="Christmas Vibes (Canada)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3600002E6_20261223T175627SQUARE.png" group-title="Entertainment" tvg-chno="4592",Christmas Vibes (Canada)
+https://jmp2.uk/stvp-CA3600002E6
+
+#EXTINF:-1 channel-id="samsungtvplus-US3600006IN" tvg-id="samsungtvplus-US3600006IN" tvg-name="Christmas Vibes (United States)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600006IN_20261223T175222SQUARE.png" group-title="Entertainment" tvg-chno="4592",Christmas Vibes (United States)
+https://jmp2.uk/stvp-US3600006IN
 
 #EXTINF:-1 channel-id="samsungtvplus-GB30003577" tvg-id="samsungtvplus-GB30003577" tvg-name="talkSPORT (United Kingdom)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB30003577_20260721T035939SQUARE.png" group-title="Sport" tvg-chno="4603",talkSPORT (United Kingdom)
 https://jmp2.uk/stvp-GB30003577
